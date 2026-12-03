@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stone templates and Beleef Admin feedback, 3 Dec 2026</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #10243a;
+      --muted: #4a5d70;
+      --line: #d7e0e6;
+      --teal: #0e7c7b;
+      --teal-soft: #e8f4f4;
+      --card: #f7fbfb;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.55;
+    }
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 650;
+      line-height: 1.2;
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+    h2 {
+      font-size: 1.4rem;
+      font-weight: 650;
+      margin: 48px 0 12px;
+      padding-top: 8px;
+      border-top: 1px solid var(--line);
+      color: var(--text);
+    }
+    h2:first-of-type { border-top: 0; margin-top: 36px; }
+    h3 {
+      font-size: 1.15rem;
+      font-weight: 650;
+      margin: 28px 0 10px;
+      color: var(--teal);
+    }
+    .lede, .toc, .note {
+      max-width: 40rem;
+    }
+    .lede {
+      color: var(--muted);
+      margin: 0 0 16px;
+    }
+    .note {
+      background: var(--teal-soft);
+      border-left: 4px solid var(--teal);
+      padding: 12px 16px;
+      margin: 0 0 28px;
+    }
+    .note p { margin: 0; }
+    .toc {
+      margin: 0 0 8px;
+      padding: 0;
+      list-style: none;
+    }
+    .toc li { margin: 0 0 6px; }
+    .toc a {
+      color: var(--teal);
+      text-decoration: none;
+    }
+    .toc a:hover, .toc a:focus {
+      text-decoration: underline;
+    }
+    .toc .sub { padding-left: 16px; }
+    p { margin: 0 0 12px; }
+    ul.points {
+      margin: 0 0 16px;
+      padding: 0 0 0 1.2rem;
+    }
+    ul.points li { margin: 0 0 8px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--card);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0 0 12px;
+    }
+    .guess {
+      background: var(--teal-soft);
+      border-left: 4px solid var(--teal);
+      padding: 2px 8px;
+      font-weight: 650;
+      color: var(--teal);
+    }
+    figure {
+      margin: 0 0 20px;
+    }
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--card);
+    }
+    figcaption {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin: 8px 0 0;
+    }
+    .pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 0 0 20px;
+    }
+    .pair figure { margin: 0; }
+    @media (max-width: 640px) {
+      main { padding: 28px 14px 64px; }
+      h1 { font-size: 1.55rem; }
+      .pair { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Stone templates and Beleef Admin feedback, 3 Dec 2026</h1>
+    <p class="lede">Caitlin's feedback on Stone templates and Beleef Admin, collected 3 Dec 2026. This is feedback only. Nothing has been changed.</p>
+    <div class="note">
+      <p>Feedback only. Nothing has been changed. This list is for review.</p>
+    </div>
+
+    <ul class="toc">
+      <li><a href="#all">Applies to all templates</a></li>
+      <li><a href="#brochure">Brochure</a></li>
+      <li class="sub"><a href="#a4portrait">A4 Portrait brochure</a></li>
+      <li class="sub"><a href="#a5side">A5 4 page, side panel</a></li>
+      <li class="sub"><a href="#a4landscape">A4 Landscape 2 page brochure</a></li>
+      <li><a href="#mailcard">Mail card (DL)</a></li>
+      <li class="sub"><a href="#justlisted">Just Listed</a></li>
+      <li class="sub"><a href="#justsold">Just Sold</a></li>
+      <li class="sub"><a href="#soldagents">Sold with agents</a></li>
+      <li class="sub"><a href="#community">Community alert</a></li>
+      <li><a href="#admin">Beleef Admin system</a></li>
+      <li class="sub"><a href="#products">Products page</a></li>
+      <li class="sub"><a href="#library">Template Library</a></li>
+    </ul>
+
+    <h2 id="all">Applies to all templates</h2>
+    <ul class="points">
+      <li>Heading: lock to one word per line, like the original (one word heading lock). The heading font size and font are wrong on most templates.</li>
+      <li>Description or content text: the wrong size and font. It is smaller and lighter than the original.</li>
+      <li>Phone number: no area code. The original shows 9427 7466. The preview shows (02) 9000 0000.</li>
+    </ul>
+
+    <h2 id="brochure">Brochure</h2>
+
+    <h3 id="a4portrait">A4 Portrait brochure</h3>
+    <p class="meta">Template: <code>stone.brochure.parramatta.a4Portrait</code></p>
+    <ul class="points">
+      <li>The preview needs fixing with the one word heading lock. The heading currently cuts off: "Designer Coastal with Effortless Fa".</li>
+      <li>Needs another variation with 3 images.</li>
+    </ul>
+    <div class="pair">
+      <figure>
+        <img src="images/a4-portrait-original.jpg" alt="Stone original A4 Portrait brochure, showing the full heading and layout.">
+        <figcaption>Stone original.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/a4-portrait-preview.jpg" alt="Beleef Template Library preview of the A4 Portrait brochure, with the heading cut off.">
+        <figcaption>Beleef Template Library preview.</figcaption>
+      </figure>
+    </div>
+
+    <h3 id="a5side">A5 4 page, side panel</h3>
+    <p class="meta">Template: <code>stone.brochure.a5FourPageSidePanel</code></p>
+    <p>Cover side panel</p>
+    <ul class="points">
+      <li>Lock the heading to one word per line, like the original.</li>
+      <li>The heading font size is wrong.</li>
+      <li>The description text size and font are wrong.</li>
+      <li>There should be no area code on the phone number.</li>
+    </ul>
+    <figure>
+      <img src="images/a5-side-panel-cover.jpg" alt="A5 4 page side panel cover. Beleef Template Library preview on the left, Stone original on the right.">
+      <figcaption>Beleef Template Library preview on the left, Stone original on the right.</figcaption>
+    </figure>
+    <p>Page 3</p>
+    <ul class="points">
+      <li>The right side content panel is meant to be dot points, not a paragraph.</li>
+    </ul>
+    <figure>
+      <img src="images/a5-page3-dotpoints.jpg" alt="A5 4 page, page 3. Beleef Template Library preview on the left shows a paragraph. Stone original on the right shows dot points.">
+      <figcaption>Beleef Template Library preview on the left, Stone original on the right.</figcaption>
+    </figure>
+
+    <h3 id="a4landscape">A4 Landscape 2 page brochure</h3>
+    <p class="meta">Template: <code>stone.brochure.a4Landscape</code></p>
+    <p>Cover</p>
+    <ul class="points">
+      <li>The same heading, description and phone issues as the A5 side panel.</li>
+    </ul>
+    <figure>
+      <img src="images/a4-landscape-cover.jpg" alt="A4 Landscape brochure cover. Beleef Template Library preview on the left, Stone original on the right.">
+      <figcaption>Beleef Template Library preview on the left, Stone original on the right.</figcaption>
+    </figure>
+    <p>Back page (floor plan)</p>
+    <ul class="points">
+      <li>The content text in the bottom panel is not the same font size or font as the original.</li>
+    </ul>
+    <figure>
+      <img src="images/a4-landscape-back.jpg" alt="A4 Landscape brochure back page. Beleef Template Library preview on the left, Stone original on the right.">
+      <figcaption>Beleef Template Library preview on the left, Stone original on the right.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/a4-landscape-floorplan.jpg" alt="A4 Landscape brochure floor plan page. Beleef Template Library preview on the left, Stone original on the right.">
+      <figcaption>Beleef Template Library preview on the left, Stone original on the right.</figcaption>
+    </figure>
+
+    <h2 id="mailcard">Mail card (DL)</h2>
+    <p>None of the mail cards are right yet, Just Listed or Sold.</p>
+
+    <h3 id="justlisted">Just Listed</h3>
+    <ul class="points">
+      <li>The heading font size and font are different from the original.</li>
+    </ul>
+    <figure>
+      <img src="images/just-listed-heading.jpg" alt="Just Listed mail card. Beleef Template Library preview on the left, Stone original on the right.">
+      <figcaption>Beleef Template Library preview on the left, Stone original on the right.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/just-listed-front.jpg" alt="Just Listed mail card front. Beleef Template Library preview on the left, Stone original on the right.">
+      <figcaption>Beleef Template Library preview on the left, Stone original on the right.</figcaption>
+    </figure>
+
+    <h3 id="justsold">Just Sold</h3>
+    <ul class="points">
+      <li>Remove the house type line ("House"). The original does not have one.</li>
+    </ul>
+    <figure>
+      <img src="images/just-sold-house-type.jpg" alt="Just Sold mail card. Beleef Template Library preview on the left shows a House line. Stone original on the right does not.">
+      <figcaption>Beleef Template Library preview on the left, Stone original on the right.</figcaption>
+    </figure>
+
+    <h3 id="soldagents">Sold with agents</h3>
+    <ul class="points">
+      <li>The bubble should just say "SOLD", not "SOLD FOR $2,850,000".</li>
+      <li><span class="guess">Guess</span> Something is missing under the address. Guess: the price line, like $10,000,000 in the original.</li>
+    </ul>
+    <figure>
+      <img src="images/sold-with-agents.jpg" alt="Sold mail card with agents. Beleef Template Library preview on the left, Stone original on the right.">
+      <figcaption>Beleef Template Library preview on the left, Stone original on the right.</figcaption>
+    </figure>
+
+    <h3 id="community">Community alert</h3>
+    <ul class="points">
+      <li>Should be able to change the back photo to an agent photo.</li>
+      <li>Needs 2 content fields: a subheading in blue, and the text underneath. Right now community alerts only has the subheading field, so the text gets cut off.</li>
+      <li>The heading is not right either, same as the others.</li>
+    </ul>
+    <figure>
+      <img src="images/community-alert.jpg" alt="Community alert mail card. Beleef Template Library preview on the left, Stone original on the right.">
+      <figcaption>Beleef Template Library preview on the left, Stone original on the right.</figcaption>
+    </figure>
+
+    <h2 id="admin">Beleef Admin system</h2>
+
+    <h3 id="products">Products page</h3>
+    <p class="meta">Page: admin.beleef.com.au/products</p>
+    <ul class="points">
+      <li>When you expand a product and click next page, the popup closes.</li>
+      <li>Needs a way to delete the trifold product ("4 page A4 trifold, 300gsm"). The red warning says <code>stone.brochure.a4TriFold is arch...</code>. <span class="guess">Guess</span> it is blocked because it is linked to an archived template. Either allow the delete, or the dev should explain why it is blocked.</li>
+    </ul>
+    <figure>
+      <img src="images/products-trifold-delete.jpg" alt="Beleef Admin Products page, showing the trifold product with a red warning that blocks delete.">
+      <figcaption>Trifold product on the Products page, with the red warning that blocks delete.</figcaption>
+    </figure>
+
+    <h3 id="library">Template Library</h3>
+    <p>Template library, Stone Real Estate, System templates.</p>
+    <ul class="points">
+      <li>Make archive work the same as Products. Archived templates should go into their own Archive tab, like the Active and Archive tabs on Products, not mixed in the list. Too much clutter.</li>
+      <li>Allow renaming templates in the Template Library. They are all called different things at the moment.</li>
+    </ul>
+    <figure>
+      <img src="images/products-archive-tabs.jpg" alt="Beleef Admin Products page, showing the Active and Archive tabs.">
+      <figcaption>Products page, with Active and Archive tabs.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/template-library-list.jpg" alt="Template Library list for Stone Real Estate system templates, with archived items mixed in.">
+      <figcaption>Template Library, with archived templates mixed in the list.</figcaption>
+    </figure>
+  </main>
+</body>
+</html>
